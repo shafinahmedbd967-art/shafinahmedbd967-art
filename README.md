@@ -192,8 +192,6 @@ Notes, labs, assignments and projects from my CSE courses at DIU, organized for 
 
 <img src="https://streak-stats.demolab.com/?user=shafinahmedbd967-art&theme=tokyonight&hide_border=true&background=00000000&ring=00C9A7&fire=0575E6&currStreakLabel=00C9A7" alt="GitHub streak" width="70%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shafinahmedbd967-art&theme=react-dark&hide_border=true&bg_color=00000000&color=00C9A7&line=0575E6&point=00F260" alt="Contribution graph" width="95%"/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shafinahmedbd967-art/shafinahmedbd967-art/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shafinahmedbd967-art/shafinahmedbd967-art/output/github-snake.svg"/>
