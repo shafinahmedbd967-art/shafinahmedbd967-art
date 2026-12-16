@@ -16,9 +16,13 @@
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## 👋 About Me
+
+<div align="center">
+<img src="assets/terminal.svg" width="100%" alt="Animated terminal introducing Shafin Ahmed"/>
+</div>
 
 I'm a **4th-year Computer Science & Engineering student at Daffodil International University**, Dhaka, focused on **Machine Learning, Natural Language Processing and Data Science**.
 
@@ -28,7 +32,7 @@ I'm a **4th-year Computer Science & Engineering student at Daffodil Internationa
 - 📝 Learning the research side too: literature review, technical writing and publication
 - 🎓 Maintaining a **3.9 CGPA** with a merit-based scholarship
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## 🔬 Featured Academic Projects
 
@@ -91,7 +95,7 @@ A full path from Python to model development: data analysis, ML, deep learning e
 | [**LibraryLockerSystem**](https://github.com/shafinahmedbd967-art/LibraryLockerSystem) | Smart library locker system with admin panel and transactions | Java Swing · OOP |
 | [**UniCoverCraft**](https://github.com/shafinahmedbd967-art/UniCoverCraft) | Cover page generator for assignments and lab reports (PDF/PNG) | JavaScript |
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## 📚 Academic Course Hub
 
@@ -149,7 +153,7 @@ Notes, labs, assignments and projects from my CSE courses at DIU, organized for 
 
 </details>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## 🧰 Tech Stack
 
@@ -184,7 +188,7 @@ Notes, labs, assignments and projects from my CSE courses at DIU, organized for 
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## 📈 GitHub Activity
 
@@ -200,9 +204,13 @@ Notes, labs, assignments and projects from my CSE courses at DIU, organized for 
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## 🎯 Current Focus
+
+<div align="center">
+<img src="assets/neural-network.svg" width="100%" alt="Animated neural network"/>
+</div>
 
 ```txt
 ▸ Deep Learning fundamentals: neural networks and CNNs
@@ -211,7 +219,7 @@ Notes, labs, assignments and projects from my CSE courses at DIU, organized for 
 ▸ Research paper writing and the publication process
 ```
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
 
